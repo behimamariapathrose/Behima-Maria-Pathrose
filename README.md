@@ -1,4 +1,5 @@
 # Hi, I'm Behima Pathrose 👋
+📍 Based in Holsbeek, Belgium · Open to on-site and hybrid roles . Driving License B
 
 Full stack developer based in Belgium. Builds interactive React interfaces, integrates frontends with backend APIs, develops APIs using PHP and Node.js, and works with MySQL databases, SQL and CRUD operations. 
 
@@ -51,7 +52,7 @@ Java · Python · C · C++
   Zichem, Belgium
   
 •	Developed and maintained batch applications using COBOL and PL/I in an enterprise mainframe environment.
-•	Worked with DB2 SQL for data retrieval, analysis and query optimisation.
+•	Worked with DB2 SQL for data retrieval, analysis and query optimization.
 •	Created and maintained JCL, PROC and SYSIN jobs; monitored job execution using SDSF and investigated abends.
 •	Used MVS utilities for file and dataset processing, backups and recovery-related activities.
 •	Supported mainframe operations involving HMC and IPL activities, and analysed application and production issues.
@@ -73,8 +74,6 @@ Java · Python · C · C++
 ## 🌍 Languages
 
 Tamil (native) · English (professional) · Dutch (B1)
-
-📍 Based in Holsbeek, Belgium · Open to on-site and hybrid roles
 
 ## 📫 Contact
 
