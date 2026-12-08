@@ -18,7 +18,7 @@ MySQL · DB2 · SQL queries · Database/table design · CRUD operations
 JSON · XML
 
 **Development Practices**
-Agile · Git · GitHub
+Agile · Jira . Git · GitHub
 
 **AI Tools**
 Claude AI · Copilot
