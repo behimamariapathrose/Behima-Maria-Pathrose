@@ -6,7 +6,7 @@ Full stack developer based in Belgium. Builds interactive React interfaces, inte
 ## 🛠️ Skills
 
 **Frontend**
-React.js · JavaScript · TypeScript · HTML5 · CSS3 · Interactive UI development · Forms
+React.js · Vue.js . JavaScript · TypeScript · HTML5 · CSS3 · Interactive UI development · Forms
 
 **Backend**
 PHP · Node.js · REST API development · API integration
